@@ -98,6 +98,18 @@ A clean vanilla registry system wired up to a SQL backend - fundamentals done ri
 
 </td>
 </tr>
+<tr>
+<td colspan="2" valign="top">
+
+### 🔥 [Habit Commit](https://github.com/Bytsuki0/habit-tracker)
+`Rust` · `Desktop App`
+
+A local-first, **offline** habit tracker with a GitHub-style contribution heatmap. You *"commit"* your day - gym, study, reading - and the grid fills in, so consistency becomes something you can actually see.
+
+Built as a Cargo workspace: a pure `core` crate (model, SQLite storage, streak and heatmap math, unit-tested against an in-memory DB), a `cli` for driving it without a window, and an `eframe`/`egui` desktop app. Ships with a growing-flame streak card, a 14-day momentum strip, milestone targets (3 → 7 → 14 → 30 → … → 365), six themes, and an optional Windows tray mini-bar so the streak stays one click away.
+
+</td>
+</tr>
 </table>
 
 
@@ -108,14 +120,14 @@ A clean vanilla registry system wired up to a SQL backend - fundamentals done ri
 
 <div align="center">
 
+<img height="200" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Bytsuki0&theme=tokyonight" alt="repos per language"/>
+<img height="200" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Bytsuki0&theme=tokyonight" alt="most used language by commits"/>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bytsuki0&layout=compact&hide_border=true&title_color=7aa2f7&text_color=c0caf5&bg_color=1a1b27&langs_count=8" alt="top langs"/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Bytsuki0&theme=tokyonight&hide_border=true&background=1a1b27&stroke=7aa2f7&ring=bb9af7&fire=7dcfff&currStreakLabel=c0caf5" alt="streak"/>
+<img src="https://streak-stats.demolab.com?user=Bytsuki0&theme=tokyonight&hide_border=true&background=1a1b27&stroke=7aa2f7&ring=bb9af7&fire=7dcfff&currStreakLabel=c0caf5" alt="streak"/>
 
 <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Bytsuki0&theme=tokyo-night&hide_border=true&bg_color=1a1b27&color=7aa2f7&line=bb9af7&point=c0caf5" alt="activity graph"/>
 
-
+<img src="https://github-profile-trophy.vercel.app/?username=Bytsuki0&theme=tokyonight&no-frame=true&no-bg=true&column=6&margin-w=10&margin-h=10" alt="trophies"/>
 
 </div>
 
