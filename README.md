@@ -65,7 +65,7 @@ class ByTsuki:
 <tr>
 <td width="50%" valign="top">
 
-### 🧠 [SourceSkillsMiner](https://github.com/Bytsuki0/SourceSkillsMiner)
+###  [SourceSkillsMiner](https://github.com/Bytsuki0/SourceSkillsMiner)
 `Python` · `Machine Learning`
 
 Infers developer skill profiles - both soft and hard skills - automatically from public GitHub data. Research-driven mining of what a developer's footprint really says about them.
@@ -73,7 +73,7 @@ Infers developer skill profiles - both soft and hard skills - automatically from
 </td>
 <td width="50%" valign="top">
 
-### 🎓 [UnifiedCongressUFLA](https://github.com/Bytsuki0/UnifiedCongressUFLA)
+###  [UnifiedCongressUFLA](https://github.com/Bytsuki0/UnifiedCongressUFLA)
 `TypeScript` · `Full-Stack`
 
 A unified platform to manage academic congresses and events at UFLA - submissions, roles, and the whole event lifecycle in one place.
@@ -83,7 +83,7 @@ A unified platform to manage academic congresses and events at UFLA - submission
 <tr>
 <td width="50%" valign="top">
 
-### 📈 [StochasticVolatility · StatsAnalyzes](https://github.com/Bytsuki0/Markdown_StochasticVolatility_StatsAnalyzes)
+###  [StochasticVolatility · StatsAnalyzes](https://github.com/Bytsuki0/Markdown_StochasticVolatility_StatsAnalyzes)
 `R` · `Quantitative Research`
 
 Open scientific reports on stochastic volatility modeling of financial time series - built for transparency and reproducibility.
@@ -91,7 +91,7 @@ Open scientific reports on stochastic volatility modeling of financial time seri
 </td>
 <td width="50%" valign="top">
 
-### 🗃️ [Registry System + SQL](https://github.com/Bytsuki0/Vanilla-RegistrySystemWithSqlConnection)
+###  [Registry System + SQL](https://github.com/Bytsuki0/Vanilla-RegistrySystemWithSqlConnection)
 `Java` · `Databases`
 
 A clean vanilla registry system wired up to a SQL backend - fundamentals done right.
@@ -101,7 +101,7 @@ A clean vanilla registry system wired up to a SQL backend - fundamentals done ri
 <tr>
 <td colspan="2" valign="top">
 
-### 🔥 [Habit Commit](https://github.com/Bytsuki0/habit-tracker)
+###  [Habit Commit](https://github.com/Bytsuki0/habit-tracker)
 `Rust` · `Desktop App`
 
 A local-first, **offline** habit tracker with a GitHub-style contribution heatmap. You *"commit"* your day - gym, study, reading - and the grid fills in, so consistency becomes something you can actually see.
